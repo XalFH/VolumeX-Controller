@@ -1,0 +1,35 @@
+name: Build VolumeX Controller APK
+on:
+workflow_dispatch:
+push:
+branches:
+- main
+jobs:
+build:
+runs-on: ubuntu-latest
+steps:
+  - name: Checkout Repository
+    uses: actions/checkout@v4
+
+  - name: Setup JDK
+    uses: actions/setup-java@v4
+    with:
+      distribution: temurin
+      java-version: '17'
+
+  - name: Setup Android SDK
+    uses: android-actions/setup-android@v3
+
+  - name: Grant Gradle Permission
+    run: chmod +x gradlew
+
+  - name: Build Debug APK
+    run: ./gradlew :app:assembleDebug
+
+  - name: Upload APK
+    uses: actions/upload-artifact@v4
+    with:
+      name: VolumeX-Controller-APK
+      path: app/build/outputs/apk/debug/*.apk
+      if-no-files-found: error
+
