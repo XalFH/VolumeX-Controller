@@ -1,0 +1,6 @@
+{
+  "name": "Volume Controller",
+  "description": "Your Volume, Your Control. A lightweight native Android utility to manage Media, Ringtone, Notification, Alarm, System, and Call volumes with a floating overlay, persistent notification controls, Quick Settings Tile, and custom presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

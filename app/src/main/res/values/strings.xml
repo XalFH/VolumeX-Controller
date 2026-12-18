@@ -1,0 +1,136 @@
+<resources>
+    <string name="app_name">Volume Controller</string>
+    <string name="app_tagline">Your Volume, Your Control.</string>
+
+    <!-- Navigation -->
+    <string name="nav_volume">Volume</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Notification Channels & Service -->
+    <string name="notif_channel_name">Volume Controls</string>
+    <string name="notif_channel_desc">Persistent quick volume controls and floating controller service status</string>
+    <string name="notif_title">Volume Controller</string>
+    <string name="notif_media_level">Media Volume: %1$d%%</string>
+    <string name="notif_muted">Media Volume: Muted</string>
+    <string name="notif_action_down">Down</string>
+    <string name="notif_action_mute">Mute</string>
+    <string name="notif_action_unmute">Unmute</string>
+    <string name="notif_action_up">Up</string>
+    <string name="notif_action_close">Stop</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="qs_tile_label">Volume</string>
+
+    <!-- Streams -->
+    <string name="stream_media">Media</string>
+    <string name="stream_media_desc">Music, videos, games &amp; streaming</string>
+    <string name="stream_ring">Ringtone</string>
+    <string name="stream_ring_desc">Incoming phone call ringtone</string>
+    <string name="stream_notification">Notification</string>
+    <string name="stream_notification_desc">Messages, alerts &amp; app notifications</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="stream_alarm_desc">Clocks &amp; scheduled timers</string>
+    <string name="stream_system">System</string>
+    <string name="stream_system_desc">Touch sounds &amp; system feedback</string>
+    <string name="stream_call">Call</string>
+    <string name="stream_call_desc">In-call earpiece or speaker volume</string>
+
+    <!-- Dashboard -->
+    <string name="cd_app_logo">Volume Controller logo</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_volume_down">Decrease media volume</string>
+    <string name="cd_volume_up">Increase media volume</string>
+    <string name="cd_mute_toggle">Toggle mute</string>
+    <string name="btn_mute">Mute</string>
+    <string name="btn_unmute">Unmute</string>
+    <string name="label_muted">Muted</string>
+    <string name="label_media_volume">Media Volume</string>
+    <string name="section_channels">Audio Channels</string>
+    <string name="section_quick_presets">Quick Presets</string>
+    <string name="status_dnd_locked">Do Not Disturb active — grant access or adjust in system settings</string>
+    <string name="status_fixed_volume">Device output volume is fixed by hardware</string>
+    <string name="status_call_min_note">Android enforces a minimum call level</string>
+    <string name="status_call_restricted">Call volume is controlled by Android during calls</string>
+    <string name="status_ring_linked">Linked with Notification volume on this device</string>
+    <string name="status_grant_dnd">Grant DND Access</string>
+    <string name="status_synced">Synced with system audio</string>
+
+    <!-- Presets -->
+    <string name="presets_title">Volume Presets</string>
+    <string name="presets_subtitle">Apply complete sound profiles with one tap</string>
+    <string name="preset_add">New Preset</string>
+    <string name="preset_edit">Edit Preset</string>
+    <string name="preset_delete">Delete</string>
+    <string name="preset_apply">Apply</string>
+    <string name="preset_applied">Applied %1$s</string>
+    <string name="preset_applied_partial">Applied %1$s (%2$s)</string>
+    <string name="preset_default_badge">Built-in</string>
+    <string name="preset_custom_badge">Custom</string>
+    <string name="preset_name_hint">Preset name (e.g. Studio, Gym)</string>
+    <string name="preset_save">Save Preset</string>
+    <string name="preset_cancel">Cancel</string>
+    <string name="preset_empty_name">Enter a preset name</string>
+    <string name="preset_delete_title">Delete preset?</string>
+    <string name="preset_delete_confirm">Remove “%1$s” permanently?</string>
+    <string name="preset_dnd_notice">Android protects Do Not Disturb mode. Grant Notification Policy access in Settings only if you want presets to silence ringtones fully.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_controls">Quick Controls</string>
+    <string name="settings_floating_title">Floating Volume Controller</string>
+    <string name="settings_floating_desc">Draggable bubble above other apps with compact panel</string>
+    <string name="settings_floating_size">Floating Button Size</string>
+    <string name="settings_floating_opacity">Floating Button Opacity</string>
+    <string name="settings_notif_title">Persistent Notification</string>
+    <string name="settings_notif_desc">Keep volume up, down &amp; mute buttons in your notification shade</string>
+    <string name="settings_qs_title">Quick Settings Tile</string>
+    <string name="settings_qs_desc">Add Volume Controller to your Android Quick Settings shade</string>
+    <string name="settings_qs_add_btn">Add Tile to Shade</string>
+    <string name="settings_qs_instructions_title">How to add manually</string>
+    <string name="settings_qs_instructions">1. Swipe down twice from the top of your screen.\n2. Tap the Edit (pencil) icon in Quick Settings.\n3. Drag “Volume” into your active tiles panel.</string>
+    <string name="settings_dnd_title">Do Not Disturb Access</string>
+    <string name="settings_dnd_granted">Granted — presets can silence Ring &amp; Notification streams</string>
+    <string name="settings_dnd_denied">Optional — needed only to mute Ring/Notification into DND</string>
+
+    <string name="settings_section_appearance">Appearance &amp; Feedback</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="settings_vibration_title">Vibration Feedback</string>
+    <string name="settings_vibration_desc">Subtle haptic pulse when adjusting volume controls</string>
+
+    <string name="settings_section_app">Application</string>
+    <string name="settings_reset_title">Reset App Settings</string>
+    <string name="settings_reset_desc">Restore default theme, overlay settings &amp; built-in presets</string>
+    <string name="settings_reset_confirm">This resets your preferences, floating button position, and restores default presets.</string>
+    <string name="settings_reset_done">Settings restored to defaults</string>
+    <string name="settings_about_title">About Volume Controller</string>
+    <string name="settings_about_desc">Version %1$s • %2$s</string>
+    <string name="settings_privacy_title">Privacy Policy</string>
+    <string name="settings_privacy_desc">Offline-first • Zero data collected</string>
+
+    <!-- Permission Dialogs -->
+    <string name="perm_overlay_title">Overlay Permission Required</string>
+    <string name="perm_overlay_body">To show the draggable floating volume button above other apps, Android requires the “Display over other apps” permission. The app continues working normally without it.</string>
+    <string name="perm_overlay_action">Open Settings</string>
+    <string name="perm_overlay_denied">Floating controller stays off until overlay permission is granted.</string>
+
+    <string name="perm_notif_title">Notification Permission Required</string>
+    <string name="perm_notif_body">Android 13+ requires notification permission to display persistent volume controls in your notification shade and keep the floating service running cleanly.</string>
+    <string name="perm_notif_denied">Notification controls need notification permission to appear.</string>
+
+    <string name="perm_dnd_title">Do Not Disturb Access</string>
+    <string name="perm_dnd_body">Android requires explicit Notification Policy access before an app can mute Ringtone or Notification streams into Silent / Do Not Disturb mode. You can skip this and still control Media and Alarm volumes.</string>
+
+    <string name="privacy_body">Volume Controller works completely offline and does not collect, transmit, sell, or share any personal information.\n\n• No internet permission is requested.\n• No accounts, analytics, or ads are included.\n• All volume presets, button positions, and preferences are stored strictly on your device using Android DataStore.\n• Overlay permission (optional) is used solely to display your floating volume button.\n• Notification permission (optional) is used solely to show your persistent volume controls.</string>
+    <string name="about_body">Volume Controller is a lightweight native Android utility designed for smooth volume management without relying on physical hardware buttons.\n\nPackage: %1$s\nVersion: %2$s\nMinimum Android: 8.0 (API 26)\nArchitecture: Native Kotlin &amp; Jetpack Compose</string>
+
+    <!-- Floating Panel -->
+    <string name="floating_panel_title">Volume</string>
+    <string name="floating_open_app">Open App</string>
+    <string name="cd_floating_bubble">Floating volume controller button. Tap to expand, drag to move.</string>
+    <string name="cd_floating_close">Close panel</string>
+    <string name="cd_floating_hide">Turn off floating controller</string>
+</resources>
